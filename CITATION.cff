@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these tasks, please cite them as below."
+title: "Bridge monitoring tasks for AI agents"
+type: software
+authors:
+  - given-names: Ayberk
+    family-names: Korkmaz
+    affiliation: "Eskişehir Osmangazi University, Civil Engineering"
+    orcid: "https://orcid.org/0009-0009-0699-090X"
+license: MIT
+repository-code: "https://github.com/Ayberkrk/bridge-monitoring-tasks"
+date-released: 2026-12-24

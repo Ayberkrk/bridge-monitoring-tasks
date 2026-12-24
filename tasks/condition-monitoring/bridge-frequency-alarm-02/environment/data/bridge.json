@@ -1,0 +1,19 @@
+{
+  "span_m": 30.0,
+  "structure": "simply supported single span, constant cross-section",
+  "accelerometer_positions_m": {
+    "A1": 5.0,
+    "A2": 10.0,
+    "A3": 15.0,
+    "A4": 20.0,
+    "A5": 25.0
+  },
+  "sampling_rate_hz": 80.0,
+  "record_length_s": 300.0,
+  "m_per_s2_per_count": 0.0003564,
+  "approximate_baseline_frequencies_hz": [
+    3.5,
+    14.0,
+    31.5
+  ]
+}

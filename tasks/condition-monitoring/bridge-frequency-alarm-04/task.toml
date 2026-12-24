@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/app/output"]
+
+[task]
+name = "bridge-monitoring/bridge-frequency-alarm-04"
+description = "Decide whether a bridge frequency alarm calls for a structural inspection, a sensor check or another measurement."
+authors = [{ name = "Ayberk Korkmaz" }]
+keywords = ["bridge", "structural-health-monitoring", "vibration", "sensor-drift"]
+
+[metadata]
+access = "public"
+approval_issue = 1  # placeholder until the scenario proposal has an issue number
+owner = "Ayberkrk"
+task_family = "Condition monitoring and diagnosis"
+asset_classes = ["highway bridge"]
+capabilities = ["signal-processing", "sensor-validation", "evidence-sufficiency", "maintenance-decision"]
+data_provenance = "Synthetic records from src/build_tasks.py with a fixed seed; assumed bridge properties, no field data"
+
+[agent]
+timeout_sec = 1800
+
+[environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+build_timeout_sec = 600
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 60
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 512

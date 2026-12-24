@@ -1,0 +1,12 @@
+{
+  "inspect_structure": true,
+  "check_sensor": false,
+  "request_measurement": false,
+  "suspect_sensor": null,
+  "frequency_change_percent": {
+    "mode_1": -1.224,
+    "mode_2": -0.06,
+    "mode_3": -1.126
+  },
+  "tolerance": 0.25
+}
