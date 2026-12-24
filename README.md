@@ -2,7 +2,7 @@
 
 Four [Harbor](https://docs.harborframework.com/) tasks that ask one question: **a bridge monitoring system reports lower natural frequencies. Did the bridge change, is a sensor wrong, or can the records not tell?**
 
-They are proposed for [AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) and have not been accepted there yet.
+They are proposed for [AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) in [issue 890](https://github.com/ibm-foundation/AssetOpsBench/issues/890) and have not been accepted there yet.
 
 ## The tasks
 

@@ -9,7 +9,7 @@ keywords = ["bridge", "structural-health-monitoring", "vibration", "sensor-drift
 
 [metadata]
 access = "public"
-approval_issue = 1  # placeholder until the scenario proposal has an issue number
+approval_issue = 890
 owner = "Ayberkrk"
 task_family = "Condition monitoring and diagnosis"
 asset_classes = ["highway bridge"]
